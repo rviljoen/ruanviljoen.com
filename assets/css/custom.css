@@ -1,0 +1,31 @@
+/* Custom CSS to fix footer visibility on mobile/iPad */
+
+/* Adjust centered content on mobile to prevent footer from being pushed off-screen */
+@media only screen and (max-width: 768px) {
+  .centered {
+    align-items: flex-start !important;
+    padding-top: 4rem;
+  }
+
+  .wrapper {
+    min-height: auto;
+  }
+
+  .footer {
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+  }
+}
+
+/* Additional fix for iPad portrait and landscape */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+  .centered {
+    align-items: flex-start !important;
+    padding-top: 6rem;
+  }
+
+  .footer {
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+  }
+}

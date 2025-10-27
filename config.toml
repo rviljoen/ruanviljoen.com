@@ -18,6 +18,7 @@ info = ["Technologist"]
 description = "Ruan Viljoen's personal page"
 keywords = "businesscard,personal"
 avatarurl = "images/avatar.jpg"
+customCSS = ["css/custom.css"]
 
 since = 2025
 enableTwemoji = true
