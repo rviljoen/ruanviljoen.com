@@ -20,7 +20,7 @@ keywords = "businesscard,personal"
 avatarurl = "images/avatar.jpg"
 customCSS = ["css/custom.css"]
 
-since = 2025
+since = 2026
 enableTwemoji = true
 colorScheme = "auto"
 hidecolorschemetoggle = false
